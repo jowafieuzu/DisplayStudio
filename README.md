@@ -55,8 +55,8 @@ Studio starts from one image (PNG, WebP or JPG) and gives you three kinds of out
 **Trimmed PNG.** Saves one plain PNG, not a ZIP:
 
 - Trimmed to the artwork, background kept transparent.
-- Resolution slider from 200 to 1024 px, starting at the image's original size.
-- Adjustable margin around the image (0 to 20%, 5% by default) and an optional white background.
+- Resolution slider from 96 to 1024 px, starting at the image's original size.
+- Adjustable margin around the image (0 to 25%, 5% by default) and an optional white background.
 - You choose the file name.
 
 ---
